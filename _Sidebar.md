@@ -3,4 +3,6 @@
 * [Download MET Norway metadata](https://github.com/metno/CASE/wiki/Download-KDVH-station-list)
 * [CASE metadata](https://github.com/metno/CASE/wiki/CASE-metadata:-merge-ECA-and-MET-metadata)
 * [Download MET Norway data](https://github.com/metno/CASE/wiki/Download-MET-Norway-data)
+* [archive by station identifier](https://github.com/metno/CASE/wiki/Create-archive-organized-by-stations-(same-as-ECA))
+* [archive by date](https://github.com/metno/CASE/wiki/Create-archive-organized-by-date)
 * [Merge CASE versions](https://github.com/metno/CASE/wiki/Merge-CASE-previous-version-with-CASE-archive)
