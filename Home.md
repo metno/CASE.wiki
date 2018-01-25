@@ -7,7 +7,7 @@ Variables
 
 Archive
 =======
-Archive: /lustre/storeB/project/metkl/senorge2/case/case_20180125
+Archive: /lustre/storeB/project/metkl/senorge2/case/case_20180112
 
 Implementation choices
 ======================
