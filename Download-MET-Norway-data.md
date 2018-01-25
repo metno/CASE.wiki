@@ -12,4 +12,7 @@ XX=CASE variable
 xxxxx=MET Norway station id
 
 Files are organized as (STAID=SOUID=MET Norway station ID):
+
+```
 STAID,SOUID,DATE,XX,Q_XX
+```
