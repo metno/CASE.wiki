@@ -1,10 +1,15 @@
 R-program: .../projects/case/case_metadata.R
 
-CASE metadata is based on ECA NO,SE,FI data on mainland (lon>2.5 deg; lat<72 deg). Consider data outside those three countries up to 600 Km of distance.
+CASE metadata is based on ECA NO,SE,FI data on mainland (lon>2.5 deg; lat<72 deg). Consider data outside those three countries up to 300 km of distance (see configuration file, _maxdisthfromNOSEFI_).
 
-MET Norwegian data replaces ECA NO. If MET NO and ECA NO stations are closer than 100m (radial distance) and 1m (altitude difference), then they are identified as the same CASE station. Otherwise, a new station is included in CASE. All the ECA NO stations without a MET corresponding station are not considered in CASE.
+MET Norwegian data replaces ECA NO. If MET NO and ECA NO stations are closer than 100m (radial distance, _match_tol_x_ in configuration file) and 1m (altitude difference, _match_tol_z_ in configuration file), then they are identified as the same CASE station. Otherwise, a new station is included in CASE.
+All the ECA NO stations without a MET corresponding station are not considered in CASE.
 
-Output is: /data/case/case_yyyymmdd/case_stations_yyyymmdd.txt
+Output is: 
+
+```
+/data/case/case_yyyymmdd/case_stations_yyyymmdd.txt
+```
 
 Table summarizing the number of stations:
 
