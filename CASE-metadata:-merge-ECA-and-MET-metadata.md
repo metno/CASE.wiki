@@ -14,7 +14,10 @@ Output is:
 Table summarizing the number of stations:
 
 Columns in output file:
+
+```
 "","staid","metnostaid","name","cn","z","lat_dec","lon_dec","etrs_laea_x","etrs_laea_y","utm33_x","utm33_y"
+```
 
 Meanings:
 * ""= count row number (get it for free when using write.csv in R)
