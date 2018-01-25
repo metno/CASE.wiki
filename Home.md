@@ -5,6 +5,8 @@ Variables
 * **TN** (daily Tmin 18-18 UTC), ECA&D element TN (TN2), MET Norway TAN
 * **TX** (daily Tmax 18-18 UTC), ECA&D element TX (TX2), MET Norway TAX 
 
+CASE time stamp indicates the end of the aggregation period (same as MET Norway, sometimes different from ECA)
+
 Archive
 =======
 Archive: /lustre/storeB/project/metkl/senorge2/case/case_20180112
