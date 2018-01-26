@@ -1,0 +1,5 @@
+Quality flags in CASE archive:
+* 0 = good
+* 1 = reported from MET Norway quality assurance system
+* 2 = reported from MET Norway quality assurance system
+* 9 = reported from ECA (“suspect”)
