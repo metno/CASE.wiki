@@ -1,11 +1,11 @@
-Quality flags in CASE archive:
+CASE archive, quality flags:
 
 * 0 = good
 * 1 = reported from MET Norway quality assurance system
 * 2 = reported from MET Norway quality assurance system
 * 9 = reported from ECA (“suspect”)
 
-Quality flags in CASE metadata file:
+CASE metadata, quality flags:
 * VARduplicate
   * 0 = ok
   * 1 = duplicate, do not use the station data
