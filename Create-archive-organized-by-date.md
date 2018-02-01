@@ -3,7 +3,7 @@ R-program: .../projects/case/case_archive_by_date.R
 Output directory: 
 
 ```
-/data/case/case_20171001/XX_date/yyyy/mm
+/data/case/case_yyyymmdd/XX_date/yyyy/mm
 ```
 
 Files are organized as:
