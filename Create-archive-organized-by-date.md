@@ -1,4 +1,4 @@
-R-program: .../projects/case/case_archive_by_date.R
+R-program: (case_archive_by_date.R)[https://github.com/metno/CASE/blob/master/case_archive_by_date.R]
 
 Output directory: 
 
