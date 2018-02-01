@@ -9,10 +9,6 @@ CASE time stamp indicates the end of the aggregation period (same as MET Norway,
 
 Archive
 =======
-Archive: 
-```
-/lustre/storeB/project/metkl/senorge2/case/case_20180112
-```
 
 * RR 
   * organized by date:
@@ -50,17 +46,3 @@ Archive:
   ```
   /lustre/storeB/project/metkl/senorge2/case/case_20180112/TX_souid_dqc
   ```
-
-Implementation choices
-======================
-* Inside Norway, data source is the MET climate database (MET=Norwegian MET institute)
-* Outside Norway, data source is ECA (ECA=ECA&D, ecad.eu). Most data is from NO=Norway, SE=Sweden, FI
-* CASE observations have been measured by sensors of weather stations. Sensors are named _sources_ of the data. Each station may have more than one sensor measuring a meteorological variable, therefore more source identifiers may be associated to a single station identifier.
-* CASE observations are unequivocally identified by the pair of: source identifier, date/time.
-* CASE presents data organized either by (i) source identifier or (ii) date/time
-* CASE time stamps mark the end of the aggregation period (the NOrsk way)
-* CASE includes whenever possible MET and ECA quality flags.
-
-1. _TODO: spatial quality control on CASE archive by date_
-1. _TODO: Update CASE archive organized by stations_
-1. _TODO: Merge CASE previous version with CASE archive (dqc flag/blacklists/…)_
