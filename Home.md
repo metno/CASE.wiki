@@ -9,15 +9,57 @@ CASE time stamp indicates the end of the aggregation period (same as MET Norway,
 
 Archive
 =======
-Archive: /lustre/storeB/project/metkl/senorge2/case/case_20180112
+Archive: 
+```
+/lustre/storeB/project/metkl/senorge2/case/case_20180112
+```
+
+* RR 
+  * organized by date:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/RR_date_dqc
+  ```
+  * organized by source identifier:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/RR_souid_dqc
+  ```
+* TG 
+  * organized by date:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TG_date_dqc
+  ```
+  * organized by source identifier:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TG_souid_dqc
+  ```
+* TN
+  * organized by date:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TN_date_dqc
+  ```
+  * organized by source identifier:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TN_souid_dqc
+  ```
+* TX
+  * organized by date:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TX_date_dqc
+  ```
+  * organized by source identifier:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/TX_souid_dqc
+  ```
 
 Implementation choices
 ======================
-* Inside Norway, use MET climate database (MET=Norwegian MET institute)
-* Outside Norway, use ECA (ECA=ECA&D, ecad.eu). Most data are from NO=Norway, SE=Sweden, FI
-* Create two CASE archives: organized by stations; organized by date
-* CASE time stamps mark the end of the aggregation period (NOrsk way)
-* CASE includes MET and ECA quality flags.
+* Inside Norway, data source is the MET climate database (MET=Norwegian MET institute)
+* Outside Norway, data source is ECA (ECA=ECA&D, ecad.eu). Most data is from NO=Norway, SE=Sweden, FI
+* CASE observations have been measured by sensors of weather stations. Sensors are named _sources_ of the data. Each station may have more than one sensor measuring a meteorological variable, therefore more source identifiers may be associated to a single station identifier.
+* CASE observations are unequivocally identified by the pair of: source identifier, date/time.
+* CASE presents data organized either by (i) source identifier or (ii) date/time
+* CASE time stamps mark the end of the aggregation period (the NOrsk way)
+* CASE includes whenever possible MET and ECA quality flags.
 
 Procedure
 =========
