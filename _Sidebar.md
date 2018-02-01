@@ -1,6 +1,6 @@
 * [CASE](https://github.com/metno/CASE/wiki/home)
 * [Description](https://github.com/metno/CASE/wiki/description) 
-* [Metadata files](https://github.com/metno/CASE/wiki/metadata)
+* [Metadata files](https://github.com/metno/CASE/wiki/metadata-files)
 * [Archive by date VAR_date_dqc](https://github.com/metno/CASE/wiki/bydate) 
 * [Archive by source VAR_souid_dqc](https://github.com/metno/CASE/wiki/bysource) 
 * [Quality flags](https://github.com/metno/CASE/wiki/Quality-flags)
