@@ -1,7 +1,14 @@
+* station metadata:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/case_stations_yyyymmdd.txt
+  ```
+* sources metadata:
+  ```
+  /lustre/storeB/project/metkl/senorge2/case/case_20180112/VAR_souid_dqc/sources.txt
+  ```
 
-```
-/data/case/case_yyyymmdd/case_stations_yyyymmdd.txt
-```
+Station metadata
+=================
 
 Table summarizing the number of stations:
 
@@ -24,3 +31,6 @@ Meanings:
 * "etrs_laea_y"=northing coordinate ETRS LAEA (m) (used for NGCD)
 * "utm33_x"=easting coordinate UTM zone 33 (m) (used for seNorge)
 * "utm33_y"=northing coordinate UTM zone 33 (m) (used for seNorge)
+
+sources metadata
+================
