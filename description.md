@@ -6,4 +6,7 @@
 * CASE presents data organized either by (i) source identifier or (ii) date/time
 * CASE time stamps mark the end of the aggregation period (the NOrsk way)
 * CASE includes whenever possible MET and ECA quality flags.
+* CASE Automatic data quality control
+  * [TITAN](https://github.com/metno/TITAN) is used for temperature TG, TX and TN
+  * [POSEIDON](https://github.com/metno/POSEIDON) is used for precipitation RR
 
