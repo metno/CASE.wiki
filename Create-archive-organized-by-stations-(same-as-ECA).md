@@ -1,5 +1,5 @@
-R-program: .../projects/case/case_archive_by_staid.R
-Output directory: /data/case/case_20171001/XX_souid
+R-program: [case_archive_by_staid.R](https://github.com/metno/CASE/blob/master/case_archive_by_staid.R)
+Output directory: .../case/case_yyyymmdd/XX_souid
 
 Files are organized as:
 staid,metnostaid,souid,date,value,qcode
