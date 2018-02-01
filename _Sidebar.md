@@ -11,4 +11,5 @@
   * [Download MET Norway data](https://github.com/metno/CASE/wiki/Download-MET-Norway-data)
   * [archive by station identifier](https://github.com/metno/CASE/wiki/Create-archive-organized-by-stations-(same-as-ECA))
   * [archive by date](https://github.com/metno/CASE/wiki/Create-archive-organized-by-date)
+  * [Automatic quality control](https://github.com/metno/CASE/wiki/Automatic-quality-control)
   * [Merge CASE versions](https://github.com/metno/CASE/wiki/Merge-CASE-previous-version-with-CASE-archive)
