@@ -1,1 +1,1 @@
-Program: (auto_dqc_var.sh)(https://github.com/metno/CASE/blob/master/auto_dqc_var.sh)
+Program: [auto_dqc_var.sh](https://github.com/metno/CASE/blob/master/auto_dqc_var.sh)
