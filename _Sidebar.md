@@ -1,5 +1,7 @@
 * [CASE](https://github.com/metno/CASE/wiki/home)
 * [Description](https://github.com/metno/CASE/wiki/description) 
+* [Archive by date](https://github.com/metno/CASE/wiki/bydate) 
+* [Archive by source](https://github.com/metno/CASE/wiki/bysource) 
 * [Quality flags](https://github.com/metno/CASE/wiki/Quality-flags)
 * [How-to build a CASE release](https://github.com/metno/CASE/wiki/howto)
   * [Download ECA](https://github.com/metno/CASE/wiki/Download-ECA)
