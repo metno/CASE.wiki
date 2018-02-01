@@ -1,4 +1,4 @@
-R-program: .../projects/case/case_metadata.R
+R-program: [case_metadata.R](https://github.com/metno/CASE)
 
 CASE metadata is based on ECA NO,SE,FI data on mainland (lon>2.5 deg; lat<72 deg). Consider data outside those three countries up to 300 km of distance (see configuration file, _maxdisthfromNOSEFI_).
 
@@ -8,7 +8,7 @@ All the ECA NO stations without a MET corresponding station are not considered i
 Output is: 
 
 ```
-/data/case/case_yyyymmdd/case_stations_yyyymmdd.txt
+.../case/case_yyyymmdd/case_stations_yyyymmdd.txt
 ```
 
 Table summarizing the number of stations:
