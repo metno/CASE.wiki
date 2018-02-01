@@ -1,11 +1,11 @@
 Download MET Norway data and save them on a temporary archive in a format similar to ECA.
-* sh: auto_case_retrieve_metno_data.sh
-* R-program: case_retrieve_metno_data.R
+* sh: [auto_case_retrieve_metno_data.sh](https://github.com/metno/CASE/blob/master/auto_case_retrieve_metno_data.sh)
+* R-program: [case_retrieve_metno_data.R](https://github.com/metno/CASE/blob/master/)
 
 Output is: 
 
 ```
-.../data/case/case_yyyymmdd/tmpXX/XXNO0xxxxx.txt
+.../case/case_yyyymmdd/tmpXX/XXNO0xxxxx.txt
 ```
 
 XX=CASE variable
