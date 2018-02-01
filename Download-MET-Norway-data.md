@@ -1,6 +1,6 @@
 Download MET Norway data and save them on a temporary archive in a format similar to ECA.
 * sh: [auto_case_retrieve_metno_data.sh](https://github.com/metno/CASE/blob/master/auto_case_retrieve_metno_data.sh)
-* R-program: [case_retrieve_metno_data.R](https://github.com/metno/CASE/blob/master/)
+* R-program: [case_retrieve_metno_data.R](https://github.com/metno/CASE/blob/master/case_retrieve_metno_data.R)
 
 Output is: 
 
