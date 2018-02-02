@@ -1,9 +1,14 @@
 CASE archive, quality flags:
 
-* 0 = good
-* 1 = reported from MET Norway quality assurance system
-* 2 = reported from MET Norway quality assurance system
-* 9 = reported from ECA (“suspect”)
+* "qcode" column:
+  * 0 = good
+  * 1 = reported from MET Norway quality assurance system
+  * 2 = reported from MET Norway quality assurance system
+  * 9 = reported from ECA (“suspect”)
+* "dqc" column:
+  * temperature, see [TITAN flags](https://github.com/metno/TITAN/wiki/Data-Quality-Control-codes)
+  * precipitation, see [POSEIDON flags](https://github.com/metno/POSEIDON/wiki/Data-Quality-Control-codes)
+    * NOTE for release 20180112
 
 CASE metadata, quality flags:
 * VARduplicate
