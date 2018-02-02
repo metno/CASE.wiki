@@ -1,7 +1,6 @@
-
-* Inside Norway, data source is the MET climate database (MET=Norwegian MET institute)
-* Outside Norway, data source is ECA (ECA=ECA&D, ecad.eu). Most data is from NO=Norway, SE=Sweden, FI
-* Observations have been measured by sensors of weather stations. Sensors are named _sources_ of the data. Each station may have more than one sensor measuring a meteorological variable, therefore more source identifiers may be associated to a single station identifier.
+* Observations have been measured by sensors that are associated to a network of weather stations. Sensors are identified as _sources_ of the data. Each station may have more than one sensor measuring the same meteorological variable, therefore more source identifiers can be associated to a single station identifier.
+* Inside Norway, source is the MET climate database station identifier (MET=Norwegian MET institute)
+* Outside Norway, source is ECA source identifier (ECA=ECA&D, ecad.eu). Most data is from NO=Norway, SE=Sweden, FI=Finland
 * Observations are unequivocally identified by the pair of: source identifier, date/time.
 * Data is organized either by (i) source identifier or (ii) date/time
 * Time stamps mark the end of the aggregation period (the NOrsk way)
