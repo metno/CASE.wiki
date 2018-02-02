@@ -38,3 +38,14 @@ Meanings:
 sources metadata
 ================
 
+Columns in output file:
+```
+staid,metnostaid,souid,percobs,percerr
+```
+
+* "staid"=case station identifier (same as ECA staid. Those ECA-Norwegian stations that do not match any Norwegian stations are excluded. Norwegian stations not included in ECA get a new id)
+* "metnostaid"=station identifier in MET Norway database (needed if we want to get dqc info back to MET Norway staff)
+* "souid"=source identifier. **This is the unique identifier of a sensor**
+* "percobs"=percentage of available observations (period of reference 1970.01.01 - 2018.01.01)
+* "percerr"=percentage of observations flagged by the data quality control (period of reference 1970.01.01 - 2018.01.01)
+
