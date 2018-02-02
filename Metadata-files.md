@@ -5,7 +5,7 @@ Files
   ```
   /lustre/storeB/project/metkl/senorge2/case/case_20180112/case_stations_yyyymmdd.txt
   ```
-* sources metadata:
+* sources metadata (one file for each variable):
   ```
   /lustre/storeB/project/metkl/senorge2/case/case_20180112/VAR_souid_dqc/sources.txt
   ```
@@ -37,3 +37,4 @@ Meanings:
 
 sources metadata
 ================
+
