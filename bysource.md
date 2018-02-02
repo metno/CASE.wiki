@@ -1,4 +1,4 @@
-Format of files 
+Format of files "case_VAR_souid_IDSOUID.txt"
 
 ```
 staid,metnostaid,souid,date,value,qcode,dqc
