@@ -13,3 +13,6 @@
   * [archive by date](https://github.com/metno/CASE/wiki/Create-archive-organized-by-date)
   * [Automatic quality control](https://github.com/metno/CASE/wiki/Automatic-quality-control)
   * [Merge CASE versions](https://github.com/metno/CASE/wiki/Merge-CASE-previous-version-with-CASE-archive)
+* [CASE for real-time applications](https://github.com/metno/CASE/wiki/realtime)
+  * [download data](https://github.com/metno/CASE/wiki/realtime_download)
+  * [post-process data](https://github.com/metno/CASE/wiki/realtime_download)
