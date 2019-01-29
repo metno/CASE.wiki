@@ -18,3 +18,12 @@ Meanings:
 
 Each XX_souid directory has a “sources.txt” file, which is organized as:
 staid,metnostaid,souid
+
+Use the command:
+
+```
+find . -type f -exec awk -v x=1000 'NR==x{exit 1}' {} \; -exec rename 's/souid/lt1000\_souid/g' {} \;
+```
+
+to rename files with less than 1000 lines such that they are not used to build the archive by date.
+
