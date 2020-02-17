@@ -10,3 +10,28 @@ Output is (see also [Metadata files](https://github.com/metno/CASE/wiki/metadata
 ```
 .../case/case_yyyymmdd/case_stations_yyyymmdd.txt
 ```
+
+NOTE:
+strange things
+MET Norway's stations ids
+
+```
+[1] 229200
+[1] 60830
+[1] 88690
+```
+
+are used for more than one station
+
+```
+> t$ST_NAME[ix]
+ [1] "HOKMARKSBERGET" "HOKMARKSBERGET" "HOKMARKSBERGET" "HOKMARKSBERGET"
+ [5] "HOKMARKSBERGET" "HOKMARKSBERGET" "HOKMARKSBERGET" "HOKMARKSBERGET"
+ [9] "HOKMARKSBERGET" "HOKMARKSBERGET"
+> ix<-which(t$STNR==60830)
+> t$ST_NAME[ix]
+[1] "SKODJE" "SKODJE"
+> ix<-which(t$STNR==88690)
+> t$ST_NAME[ix]
+[1] "HEKKINGEN FYR" "HEKKINGEN FYR"
+```
