@@ -4,6 +4,7 @@ RR suspect stations (20200212 program case_titan_ts_1.r):
 
 ```
 aux=210904;./case_titan_ts_1.r /lustre/storeB/project/metkl/senorge2/case/case_20200212/RR_souid/case_RR_souid_$aux.txt --var RR --ver 20200212 --from 1970 --to 2020
+
 find /lustre/storeB/project/metkl/senorge2/case/case_20200212/RR_souid/ -iname "case_RR_souid_*.txt" -exec ./case_titan_ts_1.r {} --var RR --ver 20200212 --from 1971 --to 2020 \;
 ```
 
