@@ -73,3 +73,34 @@ and again
 
 ```
 
+and again:
+
+```
+> ix1<-which(t$staid %in% c(5562,5568,6495,5671,6642,5706,6709,5769,341,1114,1122,1145,1146,1409,78,85,93,6038,6040,5269,5282,6112,5409,6236,5451,5473,3520,6432,5598,3531,5668,6680,5773,6826,6875,5849,7420,7448,7521,7538,7541,7563,7570,7572,7581,7586,725,7638,7640,7685))
+> t$name[ix1]
+ [1] "KANDALAKSA"                  "ST. PETERSBURG"             
+ [3] "PETROZAWODSK"                "MALUNG"                     
+ [5] "KAJAANI LENTOASEMA-1"        "DANILOVO"                   
+ [7] "PUDOZH"                      "GDOV"                       
+ [9] "NIKOLAYEVSKOYE"              "KARESUANDO"                 
+[11] "BORLANGE FLYGPLATS"          "SKAGSUDDE A"                
+[13] "MOSSEN"                      "OSTERGARNSHOLM_A"           
+[15] "LANDSORT_A"                  "AKERS_STYCKEBRUK"           
+[17] "LYCKAS"                      "FLATEN"                     
+[19] "EGGEGRUND"                   "AGO"                        
+[21] "FROSON_D"                    "STORLIEN-STORVALLEN"        
+[23] "STORA_STENSJON"              "GIELAS_A"                   
+[25] "ABELVATTNET"                 "SATIS"                      
+[27] "SMALANDSSTENAR"              "VARNAMO"                    
+[29] "MOLLSJONAS_D"                "OREBRO_FLYGPLATS"           
+[31] "MILSBO_D"                    "RIMSBO"                     
+[33] "RAMSELE"                     "DAL"                        
+[35] "VALLINGBERGET"               "LOVLUND"                    
+[37] "TJAMOTIS"                    "MUSTASAARI BJORKOBY"        
+[39] "ALAVUS SALONKYLA"            "LIPERI AHONKYLA LEPPILAMPI" 
+[41] "LIPERI KAATAMO"              "OUTOKUMPU TAIPALE MUSTAPURO"
+[43] "LIEKSA HATTUVAARA"           "ILOMANTSI MEKRIJARVI"       
+[45] "TANKAR/OJA"                  "ULKOKALLA/KALAJOKI"         
+[47] "KALVIA MAUNUMAKI"            "KAJAANI KPKI"               
+[49] "SONKAJARVI SUKEVA"           "OULU PATENIEMI"
+```
