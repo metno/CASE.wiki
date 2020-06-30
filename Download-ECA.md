@@ -12,3 +12,4 @@ Then:
 * unzip files and get: sources.txt, elements.txt, XX_SOUIDxxxxxx.txt
 * download station.txt from: http://www.ecad.eu/download/stations.txt and put it in data/ECA/ECA_yyyymmdd
 Note: there is a difference between source and station. IDsource is the unique key.
+* try: wget https://knmi-ecad-assets-prd.s3.amazonaws.com/download/ECA_nonblend_tg.zip
