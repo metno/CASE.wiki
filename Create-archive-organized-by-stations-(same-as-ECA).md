@@ -21,9 +21,10 @@ staid,metnostaid,souid
 
 NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW
 ```
- find . -iname "case*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --from_year 1970 \;
+ find . -iname "case*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --from_year 1970 --nlines 3650 \;
+ find . -iname "case_??_lt1000*" -type f -exec rename 's/lt1000/lt3650/g' {} \;
 ```
-to rename files with less than 1000 lines such that they are not used to build the archive by date.
+to rename files with less than 3650 lines (10 years) such that they are not used to build the archive by date.
 
 
 
