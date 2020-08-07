@@ -19,17 +19,19 @@ Meanings:
 Each XX_souid directory has a “sources.txt” file, which is organized as:
 staid,metnostaid,souid
 
+NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW
+```
+ find . -iname "case*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --from_year 1970 \;
+```
+to rename files with less than 1000 lines such that they are not used to build the archive by date.
+
+
+
+
 OLD-OLD-OLD-OLD-OLD-OLD-OLD-OLD-OLD
 Use the command:
 
 ```
 find . -type f -exec awk -v x=1000 'NR==x{exit 1}' {} \; -exec rename 's/souid/lt1000\_souid/g' {} \;
-```
-
-to rename files with less than 1000 lines such that they are not used to build the archive by date.
-
-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW
-```
- find . -iname "case*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --from_year 1970 \;
 ```
 to rename files with less than 1000 lines such that they are not used to build the archive by date.
