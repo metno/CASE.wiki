@@ -16,3 +16,4 @@ Files are organized as (STAID=SOUID=MET Norway station ID):
 ```
 STAID,SOUID,DATE,XX,Q_XX
 ```
+Move tmpXX dirs under aux/
