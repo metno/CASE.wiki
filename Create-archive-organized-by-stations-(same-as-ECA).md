@@ -20,19 +20,25 @@ Each XX_souid directory has a “sources.txt” file, which is organized as:
 staid,metnostaid,souid
 
 NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW-NEW
-```
- find . -iname "case*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --from_year 1970 --nlines 3650 \;
- find . -iname "case_??_lt1000*" -type f -exec rename 's/lt1000/lt3650/g' {} \;
-```
-to rename files with less than 3650 lines (10 years) such that they are not used to build the archive by date.
+Pre-processing of data, i) select time series with more than 1095 (3 years) of daily observations; ii) remove "isolated" years with less than 50% of data 
 
-
-
-
-OLD-OLD-OLD-OLD-OLD-OLD-OLD-OLD-OLD
-Use the command:
-
-```
-find . -type f -exec awk -v x=1000 'NR==x{exit 1}' {} \; -exec rename 's/souid/lt1000\_souid/g' {} \;
-```
-to rename files with less than 1000 lines such that they are not used to build the archive by date.
+* TN
+   ```
+   export ver="20210119"
+   export dir_case=/lustre/storeB/project/metkl/senorge2/case/case_$ver
+   cd $dir_case/TN_souid
+   find $dir_case/TN_souid -iname "case_TN_souid*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --min_val _60 --max_val 40 --from_year 1957 --to_year 2021 --perc_one_year 50 --nlines 1095 --rewrite --dir_rewrite $dir_case/TN_souid_adjusted \;
+   cp $dir_case/TN_souid/sources.txt $dir_case/TN_souid_adjusted
+   mv $dir_case/TN_souid $dir_case/aux/TN_souid_before_adjustment
+   mv $dir_case/TN_souid_adjusted $dir_case/TN_souid
+   ```
+* TX
+   ```
+   export ver="20210119"
+   export dir_case=/lustre/storeB/project/metkl/senorge2/case/case_$ver
+   cd $dir_case/TX_souid
+   find $dir_case/TX_souid -iname "case_TX_souid*.txt" -exec /home/senorge2/projects/CASE/case_check_rename_file_few_observations.r {} --min_val _60 --max_val 60 --from_year 1957 --to_year 2021 --perc_one_year 50 --nlines 1095 --rewrite --dir_rewrite $dir_case/TX_souid_adjusted \;
+   cp $dir_case/TX_souid/sources.txt $dir_case/TX_souid_adjusted
+   mv $dir_case/TX_souid $dir_case/aux/TX_souid_before_adjustment
+   mv $dir_case/TX_souid_adjusted $dir_case/TX_souid
+   ```
